@@ -2,7 +2,7 @@
 
 OpenBazaar is supported by several components of infrastructure that help the network run efficiently. Some of these are critical requirements, while others significantly improve the user experience and can either be run locally by a user, or offered by any third party as a substitute to the hard-coded providers in the repository.
 
-The purpose of this article is to describe each component and it's purpose. To that end, we've classfied each component into either core, primary, and secondary-level infrastructure, which are described further below.
+The purpose of this article is to describe each component and it's purpose. To that end, we've classfied each component into either core, primary, and secondary-level infrastructure, which are described further below. We also go through third party infrastructure that OpenBazaar uses.
 
 # Core-level infrastructure
 This is infrastructure that OpenBazaar would not be able to function without. There is only one component that falls under this classification: seed nodes.
@@ -26,3 +26,12 @@ This is infrastructure that OpenBazaar would not be able to function without. Th
 - Indexer
 - Search
 - Verified Moderators API
+
+# Third-party infrastructure
+
+- Infrua
+- EtherScan
+- CoinMarketCap
+- BitcoinAverage
+- bitcoinfees.21.co
+
